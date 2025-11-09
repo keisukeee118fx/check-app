@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>取引チェックリスト</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="container">
+    <h1>取引チェックリスト</h1>
+
+    <label><input type="checkbox" class="check"> PCチャート、チェックリスト表示確認</label>
+    <label><input type="checkbox" class="check"> 2時間足順張り確認</label>
+    <label><input type="checkbox" class="check"> 5分足RCI利益幅確認</label>
+    <label><input type="checkbox" class="check"> 1分足MA向き順張り確認</label>
+    <label><input type="checkbox" class="check"> 1分足RCIタイミング確認</label>
+
+    <p id="status">❌ 取引禁止！条件未達成！冷静に！</p>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+</body>
+</html>
